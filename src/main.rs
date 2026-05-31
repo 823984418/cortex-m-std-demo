@@ -49,6 +49,9 @@ fn main() -> ! {
     rtt_target::rtt_init_print!();
     allocator_init();
 
+    // Please note that Rust allocates up to 1KB of buffering for stdout,
+    // so this example is for demonstration purposes only.
+    // Avoid writing to standard output in actual use.
     println!("Hello, world!");
 
     loop {}
