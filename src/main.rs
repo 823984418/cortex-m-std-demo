@@ -15,7 +15,8 @@ use std::mem::MaybeUninit;
 use cortex_m_rt::entry;
 use libc::{size_t, ssize_t};
 
-/// cortex_m_std_dummy 将系统分配器直接委派到全局分配器，因此用户必须指定自己的全局分配器 （翻译为英文）
+/// cortex_m_std_dummy delegates the system allocator directly to the global allocator,
+/// so the user must specify their own global allocator
 fn allocator_init() {
     const HEAP_SIZE: usize = 4 * 1024;
 
