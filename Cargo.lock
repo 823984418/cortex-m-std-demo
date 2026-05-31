@@ -65,6 +65,8 @@ dependencies = [
 [[package]]
 name = "cortex-m-std-dummy"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "942100d1d7c604760ca177d18066484f25c9d50acef93e1c1a2847cde7c3ff99"
 dependencies = [
  "cortex-m",
  "libc",

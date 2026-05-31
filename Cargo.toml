@@ -2,6 +2,7 @@
 name = "cortex-m-std-demo"
 version = "0.1.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
 
 [profile.dev]
 incremental = true
@@ -22,7 +23,7 @@ panic = "immediate-abort"
 [dependencies]
 cortex-m = { version = "0.7.7", features = ["critical-section-single-core"] }
 cortex-m-rt = "0.7.5"
-cortex-m-std-dummy = { path = "../cortex-m-std-dummy", features = ["all", "linkage_weak", "nightly_linkage"] }
+cortex-m-std-dummy = { version = "0.1.0", features = ["all", "linkage_weak", "nightly_linkage"] }
 embedded-alloc = { version = "0.7.0", default-features = false, features = ["llff"] }
 rtt-target = "0.6.2"
 libc = "0.2.186"
